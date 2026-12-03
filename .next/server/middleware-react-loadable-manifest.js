@@ -1,0 +1,1 @@
+self.__REACT_LOADABLE_MANIFEST="{\"app\\\\risk\\\\page.jsx -> @/components/VillageRiskMap\":{\"id\":\"app\\\\risk\\\\page.jsx -> @/components/VillageRiskMap\",\"files\":[\"static/css/_app-pages-browser_components_VillageRiskMap_jsx.css\",\"static/chunks/_app-pages-browser_components_VillageRiskMap_jsx.js\"]}}"
