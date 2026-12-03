@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jal Swasthya (SIH25001)
 
 A community health monitoring and early warning system for water-borne diseases in rural India, built with Next.js (App Router), Tailwind CSS, Recharts, React-Leaflet, and Supabase Postgres.
@@ -31,3 +32,6 @@ A community health monitoring and early warning system for water-borne diseases 
 - IoT water-quality sensor ingestion (automated pH / turbidity / chlorine telemetry)
 - ML-based outbreak forecasting models
 - Offline-first field sync (PWA / IndexedDB) for low-connectivity rural areas
+=======
+
+>>>>>>> 6fefe514309bac9d45165354aeb2fd322e3be579
